@@ -1,14 +1,17 @@
 import java.util.Scanner;
 
 public class WordProcessing {
-    //Postcondition: return the excitement level of s as described in
-    //               the assignment instructions
+    //Postcondition: return the excitement level of s where:
+    //                 '!' characters give +2 excitement 
+    //                 '?' characters give +1 excitement 
+    //                 '.' characters give -1 excitement 
     static int excitementLevel(String s){
 
         return 0;
     }
 
     //Postcondition: Prints each word of s on its own line
+    //               using an indexOf traversal
     static void printWords(String s){
 
     }
@@ -42,3 +45,4 @@ public class WordProcessing {
         input.close();
     }
 }
+
